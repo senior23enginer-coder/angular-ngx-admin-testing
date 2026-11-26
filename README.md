@@ -108,3 +108,16 @@ Consulta [package.json](./package.json) para los scripts y [angular.json](./angu
 
 - [Repositorio de origen](https://github.com/mac2394q/angular-ngx-admin-testing)
 - Licencia de origen en [LICENSE](./LICENSE).
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Estructura y alcance
+La configuración de Angular está en [angular.json](./angular.json) y las pruebas de navegación en [e2e](./e2e). [DEV_DOCS.md](./DEV_DOCS.md) complementa la documentación del proyecto. La aplicación usa la plantilla ngx-admin y conserva el tema, las dependencias y las herramientas de la revisión original.
+### Trabajo local
+Consulta [package.json](./package.json) y [package-lock.json](./package-lock.json) antes de instalar dependencias. Usa `npm run start` para el servidor de desarrollo y `npm run build` para la compilación. Para cambios funcionales revisa `npm run test` y `npm run e2e`. Este último usa la configuración de [protractor.conf.js](./protractor.conf.js) y su entorno de navegador.
+### Punto de revisión
+Valida la página y su navegación en el tema que modificaste. Si cambia una dependencia, revisa juntos el manifiesto y el archivo de bloqueo. Usa [CONTRIBUTING.md](./CONTRIBUTING.md) para el flujo de contribución de la plantilla.
+
+<!-- station-x-repository-guide:end -->
