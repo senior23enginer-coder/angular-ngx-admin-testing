@@ -91,3 +91,20 @@ Visit [our homepage](https://www.akveo.com?utm_campaign=services%20-%20akveo%20w
 ### From Developers
 Made with :heart: by [Akveo team](https://www.akveo.com?utm_campaign=services%20-%20akveo%20website%20-%20ngx_admin%20github%20readme&utm_source=ngx_admin&utm_medium=referral&utm_content=from_developers_made_by). Follow us on [Twitter](https://twitter.com/akveo_inc) to get the latest news first!
 We're always happy to receive your feedback!
+
+## Ficha del proyecto
+
+Proyecto Angular para probar un panel de administración y escenarios de extremo a extremo.
+
+### Contenido
+
+- [e2e](./e2e), [angular.json](./angular.json), [package.json](./package.json).
+
+### Uso
+
+Consulta [package.json](./package.json) para los scripts y [angular.json](./angular.json) para los proyectos y las opciones de compilación.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/angular-ngx-admin-testing)
+- Licencia de origen en [LICENSE](./LICENSE).
